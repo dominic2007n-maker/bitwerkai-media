@@ -1,0 +1,34 @@
+import core as K; from core import *; import stopp3 as Z
+K.R[:]=[(4.,3.,"STOPP bei genau","10,00 Sekunden",(6,26,36),((0,200,220),(0,110,255),(100,255,190)),(90,240,240)),(4.,3.,"STOPP bei genau","100 km/h",(38,8,10),((255,50,50),(255,140,30),(160,30,160)),(255,130,80)),(4.,3.,"STOPP bei genau","21,0 °C",(10,20,50),((60,120,255),(255,90,70),(0,200,220)),(140,200,255)),(4.,3.,"STOPP bei genau","1.000.000 €",(6,32,18),((0,200,90),(255,200,40),(0,130,120)),(255,215,70)),(4.,3.,"STOPP bei genau","1000 Gramm",(30,10,44),((170,60,255),(255,70,150),(60,110,255)),(220,150,255)),K.R[5]]
+K.ST=ST=np.cumsum([0]+[r[0] for r in K.R]); K.TOTAL=TOTAL=float(ST[-1]); K.N=N=round(TOTAL*FPS); OK_=(80,255,150)
+hit=lambda o:abs(o)<=.0175
+def b1(c,t,o):
+    v=10+o; a=-TAU/4+TAU*(v%10)/10; glow(c,540,880,520,(90,240,240),.25); rr(c,505,520,70,70,16); col(c,(225,232,245)); c.fill(); c.new_path(); c.arc(540,880,310,0,TAU); col(c,(8,16,28)); c.fill_preserve(); col(c,(225,232,245)); c.set_line_width(26); c.stroke(); c.set_line_width(24); col(c,(255,255,255),.10); c.new_path(); c.arc(540,880,262,0,TAU); c.stroke(); col(c,OK_ if hit(o) else (90,240,240)); c.set_line_cap(1); c.new_path(); c.arc(540,880,262,-TAU/4,-TAU/4+TAU*min(.9999,v/10) if o<=0 else -TAU/4+TAU*.9999); c.stroke()
+    for i in range(50): q=i*TAU/50; r0=225 if i%5 else 208; c.move_to(540+r0*math.cos(q),880+r0*math.sin(q)); c.line_to(540+236*math.cos(q),880+236*math.sin(q)); col(c,(255,255,255),.5); c.set_line_width(4); c.stroke()
+    s=f"{v+1e-7:05.2f}".replace(".",","); font(c,"Black",150); X=540-(len(s)*88-40)/2
+    for ch in s: w=48 if ch=="," else 88; e=adv(c,ch); c.move_to(X+w/2-e/2,930); col(c,OK_ if hit(o) else (255,255,255) if o<0 else (255,90,90)); c.show_text(ch); X+=w
+def gauge(c,cx,cy,r,f,k):
+    a0,a1=TAU*.375,TAU*1.125; c.set_line_cap(1); c.set_line_width(44); c.new_path(); c.arc(cx,cy,r,a0,a1); col(c,(255,255,255),.12); c.stroke(); c.new_path(); c.arc(cx,cy,r,a0,lerp(a0,a1,cl(f,0.001,1))); c.set_source(grad(cx-r,0,cx+r,0,(0,(255,200,70)),(1,k))); c.stroke(); return lerp(a0,a1,cl(f))
+def b2(c,t,o):
+    v=100*((t/3)**.8) if o<=0 else 100+o*30; k=OK_ if hit(o) else (255,80,60); sh=v/100*3; c.save(); c.translate(sh*math.sin(t*90),sh*math.cos(t*77)); a=gauge(c,540,900,300,v/160,k)
+    for i in range(9): q=lerp(TAU*.375,TAU*1.125,i/8); text(c,str(i*20),540+222*math.cos(q),900+222*math.sin(q)+12,34,"ExtraBold",(255,255,255) if i!=5 else (255,215,70))
+    c.save(); c.translate(540,900); c.rotate(a); c.new_path(); c.move_to(0,-13); c.line_to(262,0); c.line_to(0,13); c.close_path(); col(c,(255,70,60)); c.fill(); c.restore(); c.new_path(); c.arc(540,900,34,0,TAU); col(c,(240,242,250)); c.fill(); text(c,f"{int(v+1e-6)}",540,1104,112,"Black",k if hit(o) else (255,255,255)); text(c,"km/h",540,1166,46,"ExtraBold",(210,214,230)); c.restore()
+    r=random.Random(int(t*30))
+    for i in range(int(v/8)): y=r.uniform(520,1230); s=r.choice((-1,1)); x=540+s*r.uniform(380,520); col(c,(255,255,255),.25); c.rectangle(x,y,4,r.uniform(40,160)); c.fill()
+def b3(c,t,o):
+    v=round(21+o*1.0 if o<0 else 21+o*2,1); f=(21+(o if o<0 else o*2)-16)/10; hot=cl((v-17)/5); k=OK_ if hit(o) else tuple(int(lerp(a,b,hot)) for a,b in zip((80,160,255),(255,110,60))); glow(c,360,860,380,k,.35); rr(c,290,530,140,600,70); col(c,(240,244,255)); c.fill(); c.new_path(); c.arc(360,1120,112,0,TAU); c.fill(); c.new_path(); c.arc(360,1120,84,0,TAU); col(c,k); c.fill(); lv=lerp(1040,590,cl(f)); rr(c,330,lv,60,1110-lv,30); c.fill()
+    for i in range(11): y=lerp(1040,590,i/10); col(c,(30,40,80)); c.rectangle(394,y-3,34 if i%5==0 else 20,6); c.fill()
+    y=lerp(1040,590,.5); col(c,OK_); c.set_line_width(7); c.set_dash([16,12]); c.move_to(250,y); c.line_to(470,y); c.stroke(); c.set_dash([]); text(c,f"{v:.1f}".replace(".",","),690,900,170,"Black",k if hit(o) else (255,255,255),maxw=400); text(c,"°C",690,1000,70,"Black",(210,220,240)); m="Perfekt fürs Wohnzimmer" if hit(o) else "Heizung läuft …" if o<0 else "Zu warm!"; text(c,m,690,1070,34,"SemiBold",(200,210,235),maxw=400)
+def b4(c,t,o):
+    v=int(1e6*(t/3)**2.2) if o<-1e-6 else 1000000 if o<.0001 else int(1e6+o*4e5); s=f"{v:,}".replace(",","."); k=OK_ if hit(o) else (255,215,70); glow(c,540,850,560,(255,200,40),.3); r=random.Random(5); n=int(60*cl(v/1e6))
+    for i in range(n): x=130+(i%12)*75; y=1215-(i//12)*26-abs(math.sin(i))*4; c.save(); c.translate(x,y); c.scale(1,.42); c.new_path(); c.arc(0,10,44,0,TAU); col(c,(170,110,10)); c.fill(); c.new_path(); c.arc(0,0,44,0,TAU); col(c,(255,205,60)); c.fill(); c.new_path(); c.arc(0,0,30,0,TAU); col(c,(230,165,30)); c.fill(); c.restore()
+    for i in range(16): u=(r.random()+t*r.uniform(.7,1.2))%1; x=r.uniform(110,970); c.save(); c.translate(x,lerp(480,1160,u)); c.scale(abs(math.cos(t*7+i))+.08,1); c.new_path(); c.arc(0,0,26,0,TAU); col(c,(255,210,70),.8*(1-u*.4)); c.fill(); text(c,"€",0,12,34,"Black",(150,90,0)); c.restore()
+    rr(c,90,730,900,240,56); col(c,(6,18,12),.88); c.fill_preserve(); col(c,k); c.set_line_width(6); c.stroke(); text(c,"KONTOSTAND",540,800,40,"ExtraBold",(170,200,180)); font(c,"Black",116); q=s+" €"; w=sum(34 if ch in ". " else 76 for ch in q); X=540-w/2
+    for ch in q: d=34 if ch in ". " else 76; e=adv(c,ch); c.move_to(X+d/2-e/2,920); col(c,k if o<=.02 else (255,110,90)); c.show_text(ch); X+=d
+def b5(c,t,o):
+    v=1000*cl(t/3)**.85 if o<=0 else 1000+o*130; v=round(v); k=OK_ if hit(o) else (220,150,255) if o<0 else (255,90,100); glow(c,540,900,480,(200,110,255),.28); lv=lerp(960,700,cl(v/1000)); c.save(); c.new_path(); c.move_to(300,700); c.curve_to(310,1010,770,1010,780,700); c.close_path(); c.clip(); col(c,(255,255,255),.10); c.paint(); c.new_path(); c.move_to(260,1020); [c.line_to(x,lv-60*cl(v/1000)*math.exp(-((x-540)/130)**2)+4*math.sin(x*.09+t*9)) for x in range(260,821,10)]; c.line_to(820,1020); c.close_path(); c.set_source(grad(0,640,0,960,(0,(255,250,240)),(1,(225,205,240)))); c.fill(); c.restore(); c.new_path(); c.move_to(300,700); c.curve_to(310,1010,770,1010,780,700); col(c,(240,236,255)); c.set_line_width(14); c.set_line_cap(1); c.stroke()
+    c.save(); c.rectangle(0,440,W,lv-440-50*cl(v/1000)); c.clip(); r=random.Random(int(t*60)); c.set_source(grad(520,0,560,0,(0,(240,235,250,.8)),(.5,(255,255,255,1)),(1,(230,220,245,.8)))); c.rectangle(522,470,36,600); c.fill()
+    for _ in range(26): col(c,(255,255,255),.6); c.new_path(); c.arc(540+r.gauss(0,26),r.uniform(480,960),r.uniform(2,5),0,TAU); c.fill()
+    c.restore(); rr(c,250,944,580,30,15); col(c,(215,218,232)); c.fill(); rr(c,210,974,660,226,46); c.set_source(grad(0,974,0,1200,(0,(92,80,130)),(1,(40,32,66)))); c.fill(); rr(c,300,1010,480,150,26); col(c,(10,16,14)); c.fill(); text(c,f"{v} g",540,1122,112,"Black",k,maxw=440)
+K.DR[:]=[b1,b2,b3,b4,b5]; frame=K.frame
+def sound(): Z.snd3("stoppz",2,1)
