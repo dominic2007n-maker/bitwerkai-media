@@ -57,3 +57,4 @@ Von Hand: stop_challenge_1 (27.12.), your_2027_v2, stop_new_year und pause_new_y
 Reserve en/: stop_challenge_2, pause_driving_3d, pause_everyday, pause_kitchen_3d, pause_sports, pause_construction_3d, pause_food, pause_satisfying_3d, pause_workshop, stop_challenge_3, cup_game, stop_street, eyes_lie, stop_satisfying, stop_space, stop_kitchen, stop_tech, stop_turbo, whats_missing, endless_zoom, dinner_picker, excuse_picker, odd_letter
 
 EN: von jedem Pausier-Video gibt es eine _g-Fassung mit Secret Letter, immer diese nehmen. Woerter: quellcode/geheim.py
+Von Hand bis 31.12. (EN): pause_new_year_g, stop_new_year_g, your_2027_v2
