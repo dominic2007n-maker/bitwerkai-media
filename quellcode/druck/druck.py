@@ -102,10 +102,11 @@ def stopp(namen):
                 a=.95
                 for q in m.k:
                     for u,w_ in q: c.new_path(); c.arc(u,w_,5.2,0,TAU); col(c,OR if o<=0 else (255,90,110),a); c.fill()
-            schatten(c); otext(c,"STOP the print",540,318,96,WI,20); otext(c,"at exactly 100 %",540,424,96,GE,20)
-            pc=100*f; X,Y,w,h=90,1556,790,110; otext(c,TEA[k],485,1530,44,(255,225,80),12,800); rr(c,X,Y,w,h,40); col(c,GR if ok else BK,1 if ok else .88); c.fill_preserve(); col(c,WI,.95); c.set_line_width(5); c.stroke(); tc=(6,40,24) if ok else WI; text(c,f"ROUND {k+1}/4",X+36,Y+40,28,"ExtraBold",tc,anchor="l"); text(c,LB[k],X+36,Y+92,52,"Black",tc if ok else LC[k],anchor="l"); text(c,"100.0 %" if ok else f"{pc:.1f} %",X+w-36,Y+82,72,"Black",tc if ok else (255,90,110) if o>0 else GE,anchor="r"); 
-            if ok: stempel(c,"PERFECT!",1,560,GR,120)
-            elif o>.25: stempel(c,"TOO LATE!",spring((o-.25)*1.8),560,(255,120,130),96)
+            schatten(c)
+            if o<=.25 and not ok: otext(c,"STOP the print",540,318,96,WI,20); otext(c,"at exactly 100 %",540,424,96,GE,20)
+            pc=100*f; X,Y,w,h=90,1556,790,110; otext(c,TEA[k],485,1530,44,(255,225,80),12,800); rr(c,X,Y,w,h,40); col(c,GR if ok else BK,1 if ok else .88); c.fill_preserve(); col(c,WI,.95); c.set_line_width(5); c.stroke(); tc=(6,40,24) if ok else WI; text(c,f"ROUND {k+1}/4",X+36,Y+40,28,"ExtraBold",tc,anchor="l"); text(c,LB[k],X+36,Y+92,52,"Black",tc if ok else LC[k],anchor="l"); text(c,"100,0 %" if ok else f"{pc:.1f} %".replace(".",","),X+w-36,Y+82,72,"Black",tc if ok else (255,90,110) if o>0 else GE,anchor="r"); 
+            if ok: stempel(c,"PERFECT!",1,365,GR,136)
+            elif o>.25: stempel(c,"TOO LATE!",spring((o-.25)*1.8),365,(255,120,130),112)
             if k and t-ST[k]<.12: col(c,BK,1-(t-ST[k])/.12); c.paint()
             if k<3: blende(c,ST[k+1]-t)
             else: blende(c,TE_-t)
