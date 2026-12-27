@@ -236,7 +236,7 @@ def frame(g):
         if abs(o)<=.0175:  # genau getroffen: Bild feiert
             col(c,(70,255,140)); c.set_line_width(34); c.rectangle(17,17,W-34,H-34); c.stroke(); c.save(); c.translate(540,272); c.rotate(-.03); rr(c,-380,-80,760,160,50); col(c,(70,255,140)); c.fill(); text(c,"PERFEKT!",0,44,122,"Black",(6,40,24)); c.restore(); GH.karte(c,k)
         panel(c,k,t,o)
-        if k==0 and panel.__name__=="panel" and GH.wort(): text(c,'Nur bei PERFEKT siehst du den Geheimbuchstaben!',505,1566,34,"ExtraBold",(255,225,80),.95,maxw=820)
+        if panel.__name__=="panel" and GH.wort(): text(c,GH.TE[k],505,1566,34,"ExtraBold",(255,225,80),.95,maxw=820)
         if .02<o<.14: col(c,(255,255,255),.55*(1-(o-.02)/.12)); c.paint()
     else: end(c,t)
     text(c,"BITWERK",540-22,150,32,"Black",(255,255,255),.75); font(c,"Black",32); w1=adv(c,"BITWERK"); text(c,"AI",518+w1/2+3,150,32,"Black",(255,150,60),.95,"l")

@@ -3,6 +3,9 @@
 REGEL VON DOMINIC: Jeden Morgen eine Stopp-Challenge auf Instagram + TikTok. Dazu nachmittags/abends ein anderes Video.
 Videos ohne Stimme gehen auch (mit englischem Text) auf die englischen Kanäle.
 
+NEUGIER-REGEL (Wunsch von Dominic, 27.12.), gilt fuer JEDES neue Video und jede Caption:
+1. Die erste Zeile/erste Sekunde oeffnet eine Frage. 2. Sobald eine Frage beantwortet ist, steht die naechste schon im Raum. 3. Jeden Satz streichen oder umschreiben, der etwas abschliesst, ohne Neues zu oeffnen. 4. Die groesste Frage erst ganz am Ende aufloesen (oder in den Kommentaren). 5. Nur Fragen stellen, die das Video auch beantwortet, kein leeres Clickbait. 6. Bei Erklaervideos vorher 3 erste Saetze schreiben und den staerksten nehmen.
+
 Asset-URL: https://raw.githubusercontent.com/dominic2007n-maker/bitwerkai-media/main/de/NAME.mp4 (erst Buffer upload_asset, dann create_post mit Asset-ID).
 IG/TT-Text = Text, Leerzeile, "🖨️ Meine 3D-Druck-Modelle: Link in Bio", Leerzeile, Hashtags. isAiGenerated false. Keine ElevenLabs-Zeile bei Videos ohne Stimme.
 Limits: Buffer 10 geplante Posts je Kanal; YouTube max. 1 Post pro 24 h.

@@ -60,7 +60,10 @@ def spiel(SZ,name,sp=SP):
             if ok: c.save(); c.translate(540,272); c.rotate(-.03); rr(c,-380,-80,760,160,50); col(c,BK); c.set_line_width(16); c.stroke_preserve(); col(c,GR); c.fill(); text(c,"PERFEKT!",0,44,122,"Black",(6,40,24)); c.restore(); K.GH.karte(c,k); col(c,GR); c.set_line_width(34); c.rectangle(17,17,W-34,H-34); c.stroke()
             else: q=1 if k==0 else spring(t*1.7); c.save(); c.translate(540,350); c.scale(max(q,.01),max(q,.01)); otext(c,"PAUSIERE PERFEKT",0,0,104,(255,225,80) if .02<abs(o)<.15 else WI,20); otext(c,s.info,0,78,54,WI,13,"ExtraBold" and 900); c.restore()
             panel2(c,k,t,ms)
-            if t<2.6 or o>.2: otext(c,TE[k] if not(k==0 and t<1.3) else "Tippe aufs Video!",485,1384,38,(255,225,80) if k==0 else WI,10,800,"ExtraBold",(cl(t/.2) if k else 1)*(1-cl((t-2.3)/.3) if t<2.6 else cl((o-.2)/.2)))
+            fr=(TE[0] if t>1.3 or o>-.5 else "Tippe aufs Video!") if k==0 else K.GH.frage(k)
+            if o<=.2: a_=1 if k==0 else 1-cl((o+.25)/.2) if abs(o)>.0175 else 0
+            else: fr=K.GH.frage(k+1) if k<3 else "Letzter Buchstabe! Hast du das Wort?"; a_=cl((o-.2)/.15)
+            if a_>0: otext(c,fr,485,1386,44,(255,225,80),11,800,"Black",a_)
             if .02<o<.12: col(c,WI,.45*(1-(o-.02)/.10)); c.paint()
         else:
             if 0 not in EB: q=np.zeros((H,W,4),np.uint8); q[...,3]=255; s2=C.ImageSurface(C.FORMAT_RGB24,W,H,data=q,stride=W*4); SZ[0].z(C.Context(s2),q,0,-2.2); s2.flush(); b=cv2.GaussianBlur(cv2.resize(q[...,:3],(135,240),interpolation=cv2.INTER_AREA),(0,0),6); EB[0]=(cv2.resize(b,(W,H),interpolation=cv2.INTER_CUBIC)*.32).astype(np.uint8)
