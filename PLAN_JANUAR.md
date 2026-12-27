@@ -42,3 +42,6 @@ YouTube-Text mit https://cults3d.com/@schichtwerkdsgn, Titel = TT-Titel, Kategor
 
 ## Englisch (Ordner en/)
 Metricool Free: 20 Veröffentlichungen pro Monat, jedes Netzwerk zählt einzeln, Reset am 1. des Monats. Dezember-Limit ist erreicht, bis 31.12. nur Upload von Hand.
+Metricool geplant (IG+TT+YT, je 17:00): 01.01. stop_challenge_2, 04.01. stop_sports, 07.01. say_the_color, 10.01. stop_numbers, 13.01. battery_race, 16.01. odd_one_out = 18 von 20 im Januar.
+Von Hand: stop_challenge_1 (27.12.), your_2027_v2 und stop_new_year (bis 31.12.).
+Reserve en/: stop_challenge_3, cup_game, stop_street, eyes_lie, stop_satisfying, stop_space, stop_kitchen, stop_tech, stop_turbo, whats_missing, endless_zoom, dinner_picker, excuse_picker, odd_letter
