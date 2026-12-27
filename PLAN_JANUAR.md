@@ -18,21 +18,21 @@ Cover ms | TT-Titel | Text | Hashtags. "PERFEKT-Zeile" = "Nur bei PERFEKT siehst
 | 28.12. 10:00 | stopp_challenge2 | geplant | | | |
 | 29.12. 10:00 | auto3d_parken | geplant | | | |
 | 30.12. 10:00 | cartoon_alltag | 2300 | Fängst du das Handy? | Toast, Stecker, Handy, Tasse! 🍞 Tippe aufs Video, wenn alles genau in die Kontur passt. | #challenge #alltag #reaktionstest #cartoon #stoppchallenge |
-| 31.12. 10:00 | cartoon_silvester_g | 2700 | Pausiere beim Anstoßen! | Tippe aufs Video, wenn die Gläser anstoßen! 🥂 4 Level, und am Ende wird es 2027. | #silvester #2027 #challenge #reaktionstest #neujahr |
+| 31.12. 10:00 | cartoon_silvester_g | 2700 | Pausiere beim Anstoßen! | Triffst du den Moment, in dem die Gläser anstoßen? 🥂 Und wird es am Ende wirklich 2027? | #silvester #2027 #challenge #reaktionstest #neujahr |
 | 31.12. 17:30 | stopp_silvester_g | 7500 | Stopp bei genau 2027! | Triffst du genau 2027? 🎆 Korken, Rakete, Anstoßen: 5 Runden, jede schneller. | #silvester #2027 #challenge #reaktionstest #stoppchallenge |
-| 01.01. 11:00 | satisfying3d_g | 2300 | So satisfying! | Turm, Puzzle, Kugel, Würfel! 😌 Tippe aufs Video, wenn es genau passt. | #satisfying #puzzle #challenge #3danimation #reaktionstest |
-| 02.01. 11:00 | stopp_sport_g | 5500 | Stopp beim TOR! | Korb, Tor, Dart, Strike, Ziellinie! ⚽🏀 Triffst du immer genau 0 ms? | #sport #fußball #challenge #reaktionstest #stoppchallenge |
-| 03.01. 11:00 | auto3d_fahrt_g | 2300 | Stoppst du vor den Enten? | Haltelinie, Waschanlage, Fähre, Ziel! 🚙🦆 Tippe aufs Video, wenn das Auto genau in der Kontur steht. | #auto #challenge #3danimation #reaktionstest #führerschein |
-| 04.01. 10:00 | stopp_kueche_g | 9500 | Stopp, wenn der Burger fertig ist! | Pfannkuchen, Pizza, Burger, Eis! 🍔 Triffst du immer genau 0 ms? | #essen #burger #challenge #reaktionstest #stoppchallenge |
-| 05.01. 10:00 | cartoon_sport_g | 2400 | Triffst du den Korb? | Korb, Skater, Frisbee, Torwart! 🏀 Tippe aufs Video, wenn es genau passt. | #sport #basketball #challenge #cartoon #reaktionstest |
-| 06.01. 11:00 | stopp_weltall_g | 1800 | Schaffst du die Mondlandung? | Andocken, landen, starten! 🚀 Triffst du immer genau 0 ms? Runde 5 ist richtig fies. | #weltall #rakete #challenge #reaktionstest #stoppchallenge |
-| 07.01. 10:00 | kueche3d_g | 2300 | Burger perfekt stapeln! | Burger, Ei, Topf, Butter! 🍔 Tippe aufs Video, wenn es genau passt. | #essen #burger #challenge #3danimation #reaktionstest |
-| 08.01. 10:00 | stopp_satisfying_g | 1200 | So satisfying! Triffst du 0 ms? | Richtig satisfying, aber triffst du genau 0 ms? 😌 5 Runden, jede schneller. | #satisfying #challenge #reaktionstest #domino #stoppchallenge |
-| 09.01. 11:00 | bau3d_g | 2300 | Setzt du den Container ab? | Container, Dach, Deckel, Brücke! 🏗️ Tippe aufs Video, wenn es genau passt. | #baustelle #kran #challenge #3danimation #reaktionstest |
+| 01.01. 11:00 | satisfying3d_g | 2300 | So satisfying! | Welches Teil fehlt hier noch? 😌 Tippe aufs Video, wenn es genau passt. | #satisfying #puzzle #challenge #3danimation #reaktionstest |
+| 02.01. 11:00 | stopp_sport_g | 5500 | Stopp beim TOR! | Tor oder daneben? ⚽🏀 Tippe aufs Video und triff genau 0 ms. | #sport #fußball #challenge #reaktionstest #stoppchallenge |
+| 03.01. 11:00 | auto3d_fahrt_g | 2300 | Stoppst du vor den Enten? | Stoppst du noch vor den Enten? 🚙🦆 Tippe aufs Video, wenn das Auto genau in der Kontur steht. | #auto #challenge #3danimation #reaktionstest #führerschein |
+| 04.01. 10:00 | stopp_kueche_g | 9500 | Stopp, wenn der Burger fertig ist! | Landet der Pfannkuchen wieder in der Pfanne? 🥞 Tippe aufs Video und triff genau 0 ms. | #essen #burger #challenge #reaktionstest #stoppchallenge |
+| 05.01. 10:00 | cartoon_sport_g | 2400 | Triffst du den Korb? | Geht der Ball rein? 🏀 Tippe aufs Video, wenn es genau passt. | #sport #basketball #challenge #cartoon #reaktionstest |
+| 06.01. 11:00 | stopp_weltall_g | 1800 | Schaffst du die Mondlandung? | Schaffst du die Mondlandung? 🚀 Und was passiert, wenn der Asteroid kommt? | #weltall #rakete #challenge #reaktionstest #stoppchallenge |
+| 07.01. 10:00 | kueche3d_g | 2300 | Burger perfekt stapeln! | Bleibt der Burger ganz? 🍔 Tippe aufs Video, wenn es genau passt. | #essen #burger #challenge #3danimation #reaktionstest |
+| 08.01. 10:00 | stopp_satisfying_g | 1200 | So satisfying! Triffst du 0 ms? | Was erscheint, wenn der letzte Stein fällt? 😌 Tippe aufs Video und triff genau 0 ms. | #satisfying #challenge #reaktionstest #domino #stoppchallenge |
+| 09.01. 11:00 | bau3d_g | 2300 | Setzt du den Container ab? | Hält die Brücke, wenn das Auto kommt? 🏗️ Tippe aufs Video, wenn es genau passt. | #baustelle #kran #challenge #3danimation #reaktionstest |
 | 10.01. 11:00 | stopp_strasse_g | 1800 | Stopp-Challenge: Straße | Parklücke, Ampel, Schranke: Triffst du immer genau 0 ms? 🚗 Jede Runde wird schneller. | #challenge #reaktionstest #auto #führerschein #stoppchallenge |
-| 11.01. 10:00 | cartoon_werkstatt_g | 2300 | Passt das Zahnrad? | Zahnrad, Hammer, Schlüssel, Akku! 🔧 Tippe aufs Video, wenn es genau passt. | #werkstatt #technik #challenge #cartoon #reaktionstest |
-| 12.01. 10:00 | stopp_technik_g | 1800 | Landest du die Drohne? | Drohne, Tresor, Magnete! 🧲 Triffst du immer genau 0 ms? Jede Runde wird schneller. | #technik #drohne #challenge #reaktionstest #stoppchallenge |
-| 13.01. 10:00 | cartoon_essen_g | 2300 | Passt das letzte Stück? | Pizza, Kirsche, Eis, Spiegelei! 🍕 Tippe aufs Video, wenn es genau passt. | #pizza #essen #challenge #cartoon #reaktionstest |
+| 11.01. 10:00 | cartoon_werkstatt_g | 2300 | Passt das Zahnrad? | Passt das Zahnrad, oder knallt es? 🔧 Tippe aufs Video, wenn es genau passt. | #werkstatt #technik #challenge #cartoon #reaktionstest |
+| 12.01. 10:00 | stopp_technik_g | 1800 | Landest du die Drohne? | Knackst du den Tresor? 🔐 Tippe aufs Video und triff genau 0 ms. | #technik #drohne #challenge #reaktionstest #stoppchallenge |
+| 13.01. 10:00 | cartoon_essen_g | 2300 | Passt das letzte Stück? | Passt das letzte Stück? 🍕 Tippe aufs Video, wenn es genau passt. | #pizza #essen #challenge #cartoon #reaktionstest |
 | 14.01. 10:00 | stopp_zahlen_g | 1500 | Triffst du genau 10,00? | Stopp bei genau 10,00 Sekunden! ⏱️ Danach kommen 100 km/h, 21 °C, 1.000.000 € und 1000 Gramm. | #challenge #reaktionstest #stoppchallenge #stoppuhr #satisfying |
 | 15.01. 10:00 | stopp_turbo_g | 1000 | TURBO: doppelt so schnell! | TURBO-Edition! ⚡ Runde 5 ist mehr als doppelt so schnell. Schaffst du auch nur EIN Perfekt? | #challenge #reaktionstest #schwer #reflexe #stoppchallenge |
 | ab 16.01. | neue bauen: quellcode/spiel (Pausier-Spiele) und quellcode/st.py | | | | |
