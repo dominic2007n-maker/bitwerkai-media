@@ -38,6 +38,22 @@ Cover ms | TT-Titel | Text | Hashtags. "PERFEKT-Zeile" = "Nur bei PERFEKT siehst
 | ab 16.01. | neue bauen: quellcode/spiel (Pausier-Spiele) und quellcode/st.py | | | | |
 
 ## Nachmittags (IG + TT), zusätzlich zu bereits geplanten Posts
+**NEU 27.12.: Schnitt-Raetsel** (de/schnitt_01..10, en/cut_01..10; Cover 7000 ms; Quellcode quellcode/schnitt). Laufen nachmittags IG+TT im Wechsel mit der Tabelle unten; Loesung NIE in Titel/Text nennen. Hat ein Tag schon einen Tabellen-Post, rutscht der alte Post auf den naechsten freien Nachmittag.
+| Datum | Datei | Cover ms | TT-Titel | Text | Hashtags |
+|---|---|---|---|---|---|
+| 04.01. 18:00 | schnitt_01 | 7000 | Welches Land steckt im Block? | Welches Land steckt im Block? 🔪🧩 Mit jedem Schnitt wird das Bild schärfer. Schaffst du es vor Schnitt 30? 👇 | #länderquiz #rätsel #quiz #satisfying #challenge |
+| 06.01. 18:00 | schnitt_02 | 7000 | Welches Tier steckt im Block? | Welches Tier steckt im Block? 🔪 Schaffst du es vor Schnitt 30? Schreib deine Schnittzahl 👇 | #tierquiz #rätsel #quiz #satisfying #challenge |
+| 09.01. 18:00 | schnitt_03 | 7000 | Was steckt im Block? | Siehst du es schon bei Schnitt 20? 🔪 Schreib deine Schnittzahl 👇 | #rätsel #quiz #satisfying #challenge #ratespiel |
+| 11.01. 18:00 | schnitt_04 | 7000 | Welches Land ist das? | Welches Land steckt hier drin? 🔪 Bei welchem Schnitt hattest du es? 👇 | #länderquiz #rätsel #quiz #satisfying #reisen |
+| 13.01. 18:00 | schnitt_05 | 7000 | Welches Tier ist das? | Wer versteckt sich im Block? 🔪 Schaffst du es vor Schnitt 30? 👇 | #tierquiz #rätsel #quiz #satisfying #challenge |
+| 15.01. 18:00 | schnitt_06 | 7000 | Was steckt im Block? Teil 6 | Bei welchem Schnitt erkennst du es? 🔪 👇 | #rätsel #quiz #satisfying #challenge #ratespiel |
+| 17.01. 18:00 | schnitt_07 | 7000 | Welches Land? Teil 7 | Erkennst du das Land vor Schnitt 30? 🔪 👇 | #länderquiz #rätsel #quiz #satisfying #reisen |
+| 19.01. 18:00 | schnitt_08 | 7000 | Was steckt im Block? Teil 8 | Was kommt hier raus? 🔪 Schreib deine Schnittzahl 👇 | #rätsel #quiz #satisfying #challenge #winter |
+| 21.01. 18:00 | schnitt_09 | 7000 | Welches Land? Teil 9 | Welches Land steckt im Block? 🔪 👇 | #länderquiz #rätsel #quiz #satisfying #reisen |
+| 23.01. 18:00 | schnitt_10 | 7000 | Welches Land? Teil 10 | Schaffst du das letzte Land vor Schnitt 20? 🔪 👇 | #länderquiz #rätsel #quiz #satisfying #reisen |
+YouTube: schnitt_01 am 08.01. statt bau3d_g (bau3d_g danach). EN: cut_01 geplant 03.01. 17:00 IG+TT (Metricool jetzt 20 von 20 im Januar).
+
+Alte Tabelle:
 | Datum | Datei | Cover ms | TT-Titel | Text | Hashtags |
 |---|---|---|---|---|---|
 | 04.01. 18:00 | farbe_statt_wort | 500 | Sag die FARBE, nicht das Wort! | Sag laut die Farbe, nicht das Wort! 🧠 Klingt leicht, bis Level 3 kommt. Wie viele Fehler hattest du? 👇 | #gehirntest #challenge #konzentration #farben #rätsel |
@@ -61,3 +77,29 @@ Reserve en/: stop_challenge_2, pause_driving_3d, pause_everyday, pause_kitchen_3
 
 EN: von jedem Pausier-Video gibt es eine _g-Fassung mit Secret Letter, immer diese nehmen. Woerter: quellcode/geheim.py
 Von Hand bis 31.12. (EN): pause_new_year_g, stop_new_year_g, your_2027_v2
+
+
+## SCHICHTWERK (Instagram schichtwerk.dsgn, Konto-ID 17841462163318576) - Wunsch von Dominic 27.12.: auch dort Stop-Challenges und interaktive Videos
+Posten: Windsor instagram_create_video_post, veroeffentlicht SOFORT (kein Planen), also jeden Tag per Erinnerung ein Video, 17:00. is_ai_generated false, share_to_feed true. Windsor ist nur Testversion (TRIAL): laeuft sie ab, NICHTS kaufen, Dominic die Datei zum Hochladen schicken. YouTube/TikTok Schichtwerk: erst wenn Dominic sie bei Windsor verbunden hat (get_connectors pruefen).
+Videos: Ordner schichtwerk/ (Texte im Video Englisch). Captions EN zuerst, dann 🇩🇪, am Ende "🔗 My 3D print models: Cults3D @schichtwerk.dsgn (link in bio)". Loesung nie nennen.
+| Datum 17:00 | Datei | thumb ms |
+|---|---|---|
+| 28.12. | print_01 | 6000 |
+| 29.12. | stop_print_1 | 2500 |
+| 30.12. | print_02 | 6000 |
+| 31.12. | sw_pause_satisfying | 2300 |
+| 01.01. | print_03 | 6000 |
+| 02.01. | stop_print_2 | 2500 |
+| 03.01. | print_04 | 6000 |
+| 04.01. | sw_pause_crane | 2300 |
+| 05.01. | print_05 | 6000 |
+| 06.01. | stop_print_3 | 2500 |
+| 07.01. | print_06 | 6000 |
+| 08.01. | sw_pause_parking | 2300 |
+| 09.01. | print_07 | 6000 |
+| 10.01. | sw_pause_burger | 2300 |
+| 11.01. | print_08 | 6000 |
+| 12.01. | sw_pause_workshop | 2300 |
+Text print_XX: "What am I printing? 🖨️ Layer by layer it takes shape. Can you guess it before layer 120? 👇 Comment your layer number!" / "🇩🇪 Was wird hier gedruckt? Schaffst du es vor Schicht 120? Schreib deine Schichtzahl!" #3dprinting #guess #satisfying #3ddruck #schichtwerk
+Text stop_print_X: "Can you stop the print at exactly 100 %? 🖨️ Tap the video. The light only turns on if you hit it PERFECTLY 💡 How many did you light up? 👇" / "🇩🇪 Stoppst du den Druck bei genau 100 %? Tippe aufs Video. Das Licht geht nur bei PERFEKT an!" #3dprinting #stopchallenge #reactiontest #3ddruck #schichtwerk
+Text sw_pause_X: "Can you pause it at the perfect moment? 👆 Tap the video when it fits exactly. Only PERFECT shows you the secret letter 🤫 👇" / "🇩🇪 Triffst du den perfekten Moment? Nur bei PERFEKT siehst du den Geheimbuchstaben!" #pausechallenge #reactiontest #satisfying #3danimation #schichtwerk

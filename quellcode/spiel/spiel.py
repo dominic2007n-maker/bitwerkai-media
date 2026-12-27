@@ -28,6 +28,8 @@ def kontur(mask,step=33):
     for l in L:
         p=l[:,0].astype(float); k=9; p=np.stack([np.convolve(np.r_[p[-k:,i],p[:,i],p[:k,i]],np.ones(2*k+1)/(2*k+1),'valid') for i in (0,1)],1); q=np.r_[p,p[:1]]; d=np.r_[0,np.cumsum(np.hypot(*np.diff(q,axis=0).T))]; n=max(8,round(d[-1]/step)); s=np.arange(n)*d[-1]/n; O.append(np.stack([np.interp(s,d,q[:,0]),np.interp(s,d,q[:,1])],1))
     return O
+def marke(c):
+    A,B=("SCHICHTWERK","DSGN") if __import__("os").environ.get("BW_MARKE")=="sw" else ("BITWERK","AI"); font(c,"Black",32); a=adv(c,A); b=adv(c,B); x=540-(a+b+8)/2; otext(c,A,x+a/2,150,32,WI,8); otext(c,B,x+a+8+b/2,150,32,(255,160,70),8)
 def otext(c,s,x,y,size,rgb=WI,lw=15,maxw=940,w="Black",a=1):
     s=T_(s); font(c,w,size); q=adv(c,s)
     if q>maxw: size*=maxw/q; font(c,w,size); q=adv(c,s)
@@ -68,7 +70,7 @@ def spiel(SZ,name,sp=SP):
         else:
             if 0 not in EB: q=np.zeros((H,W,4),np.uint8); q[...,3]=255; s2=C.ImageSurface(C.FORMAT_RGB24,W,H,data=q,stride=W*4); SZ[0].z(C.Context(s2),q,0,-2.2); s2.flush(); b=cv2.GaussianBlur(cv2.resize(q[...,:3],(135,240),interpolation=cv2.INTER_AREA),(0,0),6); EB[0]=(cv2.resize(b,(W,H),interpolation=cv2.INTER_CUBIC)*.32).astype(np.uint8)
             im[...,:3]=EB[0]; sf.mark_dirty(); endcard(c,t,"WIE OFT","PERFEKT?",(("4×","Reflex-Maschine"),("3×","Richtig stark"),("1–2×","Geht noch was"),("0×","Nochmal von vorn!")),"Geheimwort geknackt? Schreib's!")
-        font(c,"Black",32); w1=adv(c,"BITWERK"); otext(c,"BITWERK",518,150,32,WI,8); otext(c,"AI",518+w1/2+4+adv(c,"AI")/2,150,32,(255,160,70),8); left=D[k]-t
+        marke(c); left=D[k]-t
         if left<.22:
             q=1-left/.22; f=SZ[(k+1)%4].f if k<3 else SZ[0].f if k==4 else (40,24,70)
             for i,kk in enumerate((WI,f,BK)): c.new_path(); c.arc(540,940,max(0,1500*io(q*1.35-i*.17)),0,TAU); col(c,kk); c.fill()
