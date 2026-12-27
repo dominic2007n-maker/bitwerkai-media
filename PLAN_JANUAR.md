@@ -1,4 +1,6 @@
 # Einplan-Tabelle (Stand 27.12.2026)
+GUTHABEN-REGEL (Dominic, 28.12.): hoechstens 80 % des Wochenguthabens verbrauchen. Stand ist fuer Claude nicht sichtbar: sparsam arbeiten, bei Erinnerungen nur posten, keine neuen Videos ohne Auftrag.
+
 
 REGEL VON DOMINIC: Jeden Morgen eine Stopp-Challenge auf Instagram + TikTok. Dazu nachmittags/abends ein anderes Video.
 Videos ohne Stimme gehen auch (mit englischem Text) auf die englischen Kanäle.
