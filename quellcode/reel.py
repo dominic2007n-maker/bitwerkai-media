@@ -1,4 +1,4 @@
-import cairocffi as C, numpy as np, cv2, math, random, sys, subprocess
+import tr as LG, cairocffi as C, numpy as np, cv2, math, random, sys, subprocess
 W,H,FPS=1080,1920,60; TAU=math.tau
 # (Dauer, Treffer, Zeile1, Zeile2, Grundfarbe, Blobfarben, Akzent)
 R=[(4.0,3.0,"STOPP das Video,","bevor dein Handy aufschlägt!",(16,10,44),((112,40,255),(255,46,140),(40,90,255)),(255,70,150)),
@@ -21,15 +21,16 @@ def grad(x0,y0,x1,y1,*st):
     for p,k in st: g.add_color_stop_rgba(p,k[0]/255,k[1]/255,k[2]/255,k[3] if len(k)>3 else 1)
     return g
 def font(c,w,s): c.select_font_face("Inter "+w if w else "Inter"); c.set_font_size(s)
-def adv(c,s): return c.text_extents(s)[4]
+def adv(c,s): return c.text_extents(LG.T(s,0))[4]
 def text(c,s,x,y,size,w="Black",rgb=(255,255,255),a=1,anchor="m",maxw=None,shadow=0):
-    font(c,w,size)
+    s=LG.T(s); font(c,w,size)
     if maxw and adv(c,s)>maxw: size*=maxw/adv(c,s); font(c,w,size)
     q=adv(c,s); x0=x-(q/2 if anchor=="m" else q if anchor=="r" else 0)
     if shadow: col(c,(0,0,0),shadow*a); c.move_to(x0,y+size*.06); c.show_text(s)
     col(c,rgb,a); c.move_to(x0,y); c.show_text(s); return size
 def pop_text(c,s,x,y,size,t,rgb,w="Black",maxw=920,d=.022):
     """Buchstaben federn einzeln rein"""
+    s=LG.T(s)
     font(c,w,size)
     if adv(c,s)>maxw: size*=maxw/adv(c,s); font(c,w,size)
     x0=x-adv(c,s)/2
@@ -37,7 +38,7 @@ def pop_text(c,s,x,y,size,t,rgb,w="Black",maxw=920,d=.022):
         q=spring((t-i*d)*1.5) if t<9 else 1; 
         if q>.01 and ch!=" ":
             px=x0+adv(c,s[:i]+"|")-adv(c,"|"); wd=adv(c,ch); c.save(); c.translate(px+wd/2,y+(1-q)*70); c.rotate((1-q)*.5); c.scale(max(q,.02),max(q,.02))
-            col(c,(0,0,0),.35); c.move_to(-wd/2,size*.06); c.show_text(ch); col(c,rgb,min(1,q*1.5)); c.move_to(-wd/2,0); c.show_text(ch); c.restore()
+            col(c,(0,0,0),.35); c.move_to(-wd/2,size*.06); LG.SHOW(c,ch); col(c,rgb,min(1,q*1.5)); c.move_to(-wd/2,0); LG.SHOW(c,ch); c.restore()
 gy,gx=np.mgrid[0:240,0:135].astype(np.float32); gx/=135; gy/=135
 def bg(base,blobs,t,boost=0):
     a=np.empty((240,135,3),np.float32); a[:]=base

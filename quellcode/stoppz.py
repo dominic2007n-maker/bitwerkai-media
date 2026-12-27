@@ -10,7 +10,7 @@ def b1(c,t,o):
 def gauge(c,cx,cy,r,f,k):
     a0,a1=TAU*.375,TAU*1.125; c.set_line_cap(1); c.set_line_width(44); c.new_path(); c.arc(cx,cy,r,a0,a1); col(c,(255,255,255),.12); c.stroke(); c.new_path(); c.arc(cx,cy,r,a0,lerp(a0,a1,cl(f,0.001,1))); c.set_source(grad(cx-r,0,cx+r,0,(0,(255,200,70)),(1,k))); c.stroke(); return lerp(a0,a1,cl(f))
 def b2(c,t,o):
-    v=100*((t/3)**.8) if o<=0 else 100+o*30; k=OK_ if hit(o) else (255,80,60); sh=v/100*3; c.save(); c.translate(sh*math.sin(t*90),sh*math.cos(t*77)); a=gauge(c,540,900,300,v/160,k)
+    v=100 if abs(o)<.04 else 100*((t/3)**.8) if o<=0 else 100+o*30; k=OK_ if hit(o) else (255,80,60); sh=v/100*3; c.save(); c.translate(sh*math.sin(t*90),sh*math.cos(t*77)); a=gauge(c,540,900,300,v/160,k)
     for i in range(9): q=lerp(TAU*.375,TAU*1.125,i/8); text(c,str(i*20),540+222*math.cos(q),900+222*math.sin(q)+12,34,"ExtraBold",(255,255,255) if i!=5 else (255,215,70))
     c.save(); c.translate(540,900); c.rotate(a); c.new_path(); c.move_to(0,-13); c.line_to(262,0); c.line_to(0,13); c.close_path(); col(c,(255,70,60)); c.fill(); c.restore(); c.new_path(); c.arc(540,900,34,0,TAU); col(c,(240,242,250)); c.fill(); text(c,f"{int(v+1e-6)}",540,1104,112,"Black",k if hit(o) else (255,255,255)); text(c,"km/h",540,1166,46,"ExtraBold",(210,214,230)); c.restore()
     r=random.Random(int(t*30))
