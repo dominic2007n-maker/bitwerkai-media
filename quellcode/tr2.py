@@ -371,3 +371,74 @@ macht die besten Fotos|takes the best photos
 überlebt jeden Sturz|survives every drop"""
 D=dict(l.split("|",1) for l in P.split("\n"))
 RX=[(r"LEVEL (\d) von (\d)",r"LEVEL \1 of \2"),(r"LEVEL (\d): (\d) SYMBOLE",r"LEVEL \1: \2 SYMBOLS"),(r"(LEVEL|Level) ([\d–]+)(:?)",r"\1 \2\3"),(r"(\d) von (\d)",r"\1 of \2"),(r"TÄUSCHUNG (\d) von (\d)",r"ILLUSION \1 of \2"),(r"\+(\d+) Cent\. Ärgerlich\.",r"+\1 cents. Ouch."),(r"Noch 1 Sekunde(\.*)",r"1 second left\1"),(r"Wird geladen(\.*)",r"Downloading\1"),(r"Becher (\d)!",r"Cup \1!")]
+
+SPIEL="""PAUSIERE PERFEKT|PAUSE PERFECTLY
+Tippe aufs Video!|Tap the video!
+Level 4 ist richtig fies!|Level 4 is brutal!
+Gleich kommt das TURBO-Level!|TURBO level coming up!
+Letztes Level: TURBO!|Last level: TURBO!
+wenn die Gläser anstoßen|when the glasses clink
+wenn der Hut sitzt|when the hat fits
+wenn die Rakete passt|when the rocket fits
+wenn es 2027 ist|when it's 2027
+UPS!|OOPS!
+wenn der Toast passt|when the toast fits
+wenn der Stecker drin ist|when it's plugged in
+wenn du das Handy fängst|when you catch the phone
+wenn die Tasse richtig steht|when the mug is in place
+BZZT!|BZZT!
+KNACK!|CRACK!
+NEIN!|NOOO!
+wenn das Zahnrad passt|when the gear fits
+wenn der Hammer trifft|when the hammer hits
+wenn der Schlüssel steckt|when the key is in
+wenn der Akku sitzt|when the battery is in
+KLONK!|CLONK!
+BÄM!|BAM!
+KLICK!|CLICK!
+BOING!|BOING!
+wenn der Ball im Korb ist|when the ball is in
+wenn der Skater landet|when the skater lands
+wenn die Scheibe passt|when the frisbee fits
+wenn du den Ball hältst|when you save the ball
+SWISH!|SWISH!
+AUTSCH!|OUCH!
+DANEBEN!|MISSED!
+FLUTSCH!|WHOOSH!
+wenn das Stück passt|when the slice fits
+wenn die Kirsche sitzt|when the cherry is on top
+wenn die Kugel sitzt|when the scoop is on top
+wenn das Ei auf dem Brot liegt|when the egg is on the bread
+PLATSCH!|SPLASH!
+OH NEIN!|OH NO!
+genau in der Parklücke|right in the parking spot
+wenn du richtig einparkst|when it's parked right
+rückwärts in die Lücke|reversing into the gap
+mitten im Drift|in the middle of the drift
+DRIFT!|DRIFT!
+genau vor der Haltelinie|right at the stop line
+mitten in der Waschanlage|inside the car wash
+mitten auf der Fähre|in the middle of the ferry
+genau an der Ziellinie|right at the finish line
+QUAAAK!|QUAAACK!
+ZIEL!|FINISH!
+wenn der Container sitzt|when the container lands
+wenn das Dach sitzt|when the roof is on
+wenn der Deckel zu ist|when the hole is covered
+wenn die Brücke passt|when the bridge fits
+UND WEG!|BYE BYE!
+SCHIEF!|CROOKED!
+VORBEI!|MISSED IT!
+wenn der Burger fertig ist|when the burger is done
+wenn das Ei im Becher sitzt|when the egg is in the cup
+wenn der Deckel sitzt|when the lid is on
+wenn die Butter liegt|when the butter lands
+HOPPLA!|WHOOPS!
+KLAPPER!|CLATTER!
+wenn der Turm fertig ist|when the tower is done
+wenn das Puzzle passt|when the puzzle fits
+wenn die Kugel im Ring ist|when the ball is in the ring
+wenn der Würfel bündig ist|when the cube is flush
+ZACK!|ZAP!
+PLUMPS!|PLOP!"""
+D.update(l.split("|",1) for l in SPIEL.split("\n"))
