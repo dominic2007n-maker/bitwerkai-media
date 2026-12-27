@@ -1,4 +1,4 @@
-import tr as LG, cairocffi as C, numpy as np, cv2, math, random, sys, subprocess
+import geheim as GH, tr as LG, cairocffi as C, numpy as np, cv2, math, random, sys, subprocess
 W,H,FPS=1080,1920,60; TAU=math.tau
 # (Dauer, Treffer, Zeile1, Zeile2, Grundfarbe, Blobfarben, Akzent)
 R=[(4.0,3.0,"STOPP das Video,","bevor dein Handy aufschlägt!",(16,10,44),((112,40,255),(255,46,140),(40,90,255)),(255,70,150)),
@@ -199,7 +199,7 @@ def end(c,t):
         if q<=.01: continue
         c.save(); c.translate((1-q)*(-900 if i%2 else 900),0); rr(c,110,y,860,128,36); col(c,(255,255,255),.11); c.fill_preserve(); col(c,k,.9); c.set_line_width(4); c.stroke(); rr(c,128,y+16,230,96,26); col(c,k); c.fill(); text(c,a,243,y+88,64,"Black",(14,10,30)); text(c,b,396,y+83,54,"ExtraBold",anchor="l"); c.restore()
     q=spring((t-1.7)*1.3)
-    if q>.01: c.save(); c.translate(540,1330); s=q*(1+.03*math.sin(t*9)); c.scale(s,s); rr(c,-420,-62,840,124,62); col(c,(255,212,40)); c.fill(); text(c,"Schreib deinen Score!",0,22,62,"Black",(24,12,40)); c.restore()
+    if q>.01: c.save(); c.translate(540,1330); s=q*(1+.03*math.sin(t*9)); c.scale(s,s); rr(c,-420,-62,840,124,62); col(c,(255,212,40)); c.fill(); text(c,"Geheimwort geknackt? Schreib's!" if GH.wort() else "Schreib deinen Score!",0,20,62,"Black",(24,12,40),maxw=770); c.restore()
     q=io((t-2.1)/.4)
     if q>0: c.save(); c.translate(0,(1-q)*60); rr(c,150,1430,780,122,32); col(c,(10,10,18),.8*q); c.fill_preserve(); col(c,(255,122,26),q); c.set_line_width(4); c.stroke(); text(c,"Meine 3D-Druck-Modelle:",540,1478,31,"SemiBold",(215,218,228),q); text(c,"cults3d.com/@schichtwerkdsgn",540,1526,41,"ExtraBold",(255,150,60),q); c.restore()
 DR=[r1,r2,r3,r4,r5]
@@ -234,8 +234,9 @@ def frame(g):
         if abs(o)>.0175: pop_text(c,a,540,330,74,tt,(255,255,255),"ExtraBold"); pop_text(c,b,540,428,104,tt-.10,acc,maxw=940)
         if k==0 and t<2.2: q=1-io((t-1.9)/.3); text(c,"Tippe aufs Video zum Pausieren",540,1262,36,"SemiBold",(255,255,255),q*(.75+.25*math.sin(t*8)))
         if abs(o)<=.0175:  # genau getroffen: Bild feiert
-            col(c,(70,255,140)); c.set_line_width(34); c.rectangle(17,17,W-34,H-34); c.stroke(); c.save(); c.translate(540,366); c.rotate(-.04); rr(c,-440,-112,880,224,56); col(c,(70,255,140)); c.fill(); text(c,"PERFEKT!",0,58,160,"Black",(6,40,24)); c.restore()
+            col(c,(70,255,140)); c.set_line_width(34); c.rectangle(17,17,W-34,H-34); c.stroke(); c.save(); c.translate(540,272); c.rotate(-.03); rr(c,-380,-80,760,160,50); col(c,(70,255,140)); c.fill(); text(c,"PERFEKT!",0,44,122,"Black",(6,40,24)); c.restore(); GH.karte(c,k)
         panel(c,k,t,o)
+        if k==0 and panel.__name__=="panel" and GH.wort(): text(c,'Nur bei PERFEKT siehst du den Geheimbuchstaben!',505,1566,34,"ExtraBold",(255,225,80),.95,maxw=820)
         if .02<o<.14: col(c,(255,255,255),.55*(1-(o-.02)/.12)); c.paint()
     else: end(c,t)
     text(c,"BITWERK",540-22,150,32,"Black",(255,255,255),.75); font(c,"Black",32); w1=adv(c,"BITWERK"); text(c,"AI",518+w1/2+3,150,32,"Black",(255,150,60),.95,"l")

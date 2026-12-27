@@ -372,7 +372,9 @@ macht die besten Fotos|takes the best photos
 D=dict(l.split("|",1) for l in P.split("\n"))
 RX=[(r"LEVEL (\d) von (\d)",r"LEVEL \1 of \2"),(r"LEVEL (\d): (\d) SYMBOLE",r"LEVEL \1: \2 SYMBOLS"),(r"(LEVEL|Level) ([\d–]+)(:?)",r"\1 \2\3"),(r"(\d) von (\d)",r"\1 of \2"),(r"TÄUSCHUNG (\d) von (\d)",r"ILLUSION \1 of \2"),(r"\+(\d+) Cent\. Ärgerlich\.",r"+\1 cents. Ouch."),(r"Noch 1 Sekunde(\.*)",r"1 second left\1"),(r"Wird geladen(\.*)",r"Downloading\1"),(r"Becher (\d)!",r"Cup \1!")]
 
-SPIEL="""PAUSIERE PERFEKT|PAUSE PERFECTLY
+SPIEL="""Nur bei PERFEKT siehst du den Geheimbuchstaben!|Only a PERFECT shows the secret letter!
+Geheimwort geknackt? Schreib's!|Cracked the word? Comment it!
+PAUSIERE PERFEKT|PAUSE PERFECTLY
 Tippe aufs Video!|Tap the video!
 Level 4 ist richtig fies!|Level 4 is brutal!
 Gleich kommt das TURBO-Level!|TURBO level coming up!

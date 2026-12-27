@@ -1,6 +1,6 @@
 import core as K; from core import *; from lib2 import CH
 SP=(1.,1.08,1.2,1.35,1.55); LAB=("LEICHT","MITTEL","SCHWER","SEHR SCHWER","TURBO"); LC=((90,235,150),(120,210,255),(255,205,70),(255,140,60),(255,80,120))
-TE=("Es wird von Runde zu Runde schneller!","Runde 5 ist richtig fies!","Ab jetzt wird's schneller!","Nur noch eine danach …","Letzte Runde: TURBO!")
+TE=("Nur bei PERFEKT siehst du den Geheimbuchstaben!","Runde 5 ist richtig fies!","Ab jetzt wird's schneller!","Nur noch eine danach …","Letzte Runde: TURBO!")
 def pal(i): return [((14,10,46),((112,40,255),(0,190,255),(255,70,150))),((6,26,40),((0,180,230),(0,110,255),(90,255,190))),((44,14,6),((255,120,20),(255,50,70),(255,200,40))),((8,32,20),((0,210,120),(0,140,220),(190,255,80))),((38,6,34),((255,40,150),(120,50,255),(255,120,60))),((8,12,50),((70,90,255),(0,180,255),(180,60,255)))][i]
 def make(S,sp=SP):
     """S: 5x (zeile1,zeile2,palette,akzent,zeichenfunktion)"""
@@ -9,7 +9,7 @@ def make(S,sp=SP):
     if K.panel.__name__!="pan2":
         old=K.panel
         def pan2(c,k,t,o):
-            old(c,k,t,o); q=1 if k==0 else spring((t-.05)*1.6); c.save(); c.translate(0,(1-q)*320); font(c,"ExtraBold",30); w=adv(c,K.LG.T(f"RUNDE {k+1}/5")); text(c,LAB[k],120+w+22,1332,30,"Black",LC[k],anchor="l"); text(c,TE[k],505,1566,34,"ExtraBold",(255,255,255),.85); c.restore()
+            old(c,k,t,o); q=1 if k==0 else spring((t-.05)*1.6); c.save(); c.translate(0,(1-q)*320); font(c,"ExtraBold",30); w=adv(c,K.LG.T(f"RUNDE {k+1}/5")); text(c,LAB[k],120+w+22,1332,30,"Black",LC[k],anchor="l"); text(c,TE[k],505,1566,34,"ExtraBold",(255,225,80) if k==0 else (255,255,255),.95,maxw=820); c.restore()
         K.panel=pan2
 def sound(name,ch,sty=0,bpm=.5):
     import slib as S; from slib import put,ding,boom,click,whoosh,pop,rise,tm
