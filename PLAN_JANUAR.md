@@ -1,5 +1,8 @@
 # Einplan-Tabelle (Stand 27.12.2026)
 GUTHABEN-REGEL (Dominic, 28.12.): hoechstens 80 % des Wochenguthabens verbrauchen. Stand ist fuer Claude nicht sichtbar: sparsam arbeiten, bei Erinnerungen nur posten, keine neuen Videos ohne Auftrag.
+STAND 29.12.: Buffer lehnt neue automatische YouTube-Posts im Free-Tarif ab ("not available on the Free plan right now"); Dunkelmodus YT 29.12. fehlgeschlagen (Tageslimit). Schon geplante YT-Posts pruefen, ob sie rausgehen. Nichts kaufen; Dominic laedt YT von Hand hoch oder Erinnerung (notification), wenn er zustimmt.
+ZAHLEN 29.12.: Stopp-Challenges IG 1456/1653, TT 840/527, YT 1213/1092 Aufrufe; Erklaervideos IG 149/204, TT 262/333, YT 43/398. Challenges klar bevorzugen.
+
 
 
 REGEL VON DOMINIC: Jeden Morgen eine Stopp-Challenge auf Instagram + TikTok. Dazu nachmittags/abends ein anderes Video.
