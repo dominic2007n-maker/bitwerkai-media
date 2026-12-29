@@ -53,7 +53,7 @@ Satisfying (de/satisfying_X, en/satisfying_rings|grow|colors|sync|jars|pi; Quell
 | satisfying_regen | 15000 | Welches Glas ist zuerst voll? | Setz auf ein Glas, bevor es losgeht! 🫙 Welche Farbe ist zuerst voll? 👇 |
 | satisfying_pilinie | 12000 | Trifft die Linie ihren Start? | Findet diese Linie jemals zurück zum Anfang? 🌀 Ja oder nein? 👇 |
 Hashtags: #satisfying #oddlysatisfying #animation #entspannung
-YOUTUBE: macht Dominic komplett selbst (29.12.), Buffer-YT-Posts liegen als Entwuerfe. Liste an ihn: 30.12. satisfying_ringe, 31.12. stopp_silvester_g, 01.01. schnitt_01, 02.01. auto3d_parken_g, 03.01. satisfying_wachs, 04.01. schnitt_02, 05.01. stopp_challenge_3_g, 06.01. satisfying_krieg, 07.01. kueche3d_g. Am 07.01. naechste Liste schicken.
+YOUTUBE: macht Dominic komplett selbst (29.12.), Buffer-YT-Posts liegen als Entwuerfe. Liste an ihn: 30.12. satisfying_ringe, 31.12. stopp_silvester_g, 01.01. schnitt_01, 02.01. auto3d_parken_g, 03.01. satisfying_wachs, 04.01. schnitt_02, 05.01. stopp_challenge_3_g, 06.01. satisfying_krieg, 07.01. kueche3d_g. GEAENDERT 29.12. abends: YT 30.12. 10:00 auto3d_parken_g + 18:00 satisfying_ringe, danach ab 02.01. alles einen Tag frueher (Ende 06.01.); am 06.01. naechste Liste schicken. Regel: morgens Mitmach-/Lernvideos, abends Satisfying.
 
 ## Nachmittags (IG + TT), zusätzlich zu bereits geplanten Posts
 **NEU 27.12.: Schnitt-Raetsel** (de/schnitt_01..10, en/cut_01..10; Cover 7000 ms; Quellcode quellcode/schnitt). Laufen nachmittags IG+TT im Wechsel mit der Tabelle unten; Loesung NIE in Titel/Text nennen. Hat ein Tag schon einen Tabellen-Post, rutscht der alte Post auf den naechsten freien Nachmittag.
