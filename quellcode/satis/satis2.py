@@ -27,7 +27,7 @@ def sand(name="pilzhaus"):
         def f(c):
             if t<TF: titel(c,T2("Was malt","What is the"),T2("DER SAND?","SAND DRAWING?"))
             else: fertig(c,t,TF,T2("PILZHAUS!","MUSHROOM HOUSE!"),MI)
-            rr(c,X0-5,Y0-5,SZ+10,SZ+10,16); col(c,WI,.85); c.set_line_width(7); c.stroke(); panel3(c,T2("KÖRNER","GRAINS"),f"{int(a):,}".replace(",","." if not EN else ","),T2("FERTIG","DONE"),f"{int(100*a/n/n)} %")
+            rr(c,X0-5,Y0-5,SZ+10,SZ+10,16); col(c,WI,.85); c.set_line_width(7); c.stroke(); panel3(c,T2("KÖRNER","GRAINS"),(str(int(a)) if EN else f"{int(a):,}".replace(",",".")),T2("FERTIG","DONE"),f"{int(100*a/n/n)} %")
         return kopf(O,f)
     def ton(S):
         flaeche(S,TEND,v=.05); x=S.tm(T1); S.put("f",S.flt(S.ns(T1),2500,9000)*np.minimum(1,x/.5)*np.minimum(1,(T1-x)/.4)*(.8+.2*np.sin(x*3)),0,.10)
