@@ -1,5 +1,7 @@
 # Einplan-Tabelle (Stand 27.12.2026)
 GUTHABEN-REGEL (Dominic, 28.12.): hoechstens 80 % des Wochenguthabens verbrauchen. Stand ist fuer Claude nicht sichtbar: sparsam arbeiten, bei Erinnerungen nur posten, keine neuen Videos ohne Auftrag.
+YOUTUBE NEU (30.12. nachts, Wunsch Dominic: aufholen, 2 am Tag; ersetzt aeltere YT-Listen; Upload ueber Windsor Konto 302525 mit publish_at): 31.12. 10:00 stopp_silvester_g, 14:00 satisfying_ringe, 18:00 schnitt_01 | 01.01. 11:00 auto3d_parken_g, 18:00 satisfying_wachs | 02.01. 10:00 schnitt_02, 18:00 satisfying_sand | 03.01. 10:00 stopp_challenge_3_g, 18:00 satisfying_krieg | 04.01. 10:00 kueche3d_g, 18:00 satisfying_steine. Reicht das Tageskontingent nicht, zuerst die fruehesten. Vorher pruefen, ob Dominic satisfying_ringe schon selbst hochgeladen hat.
+
 STAND 29.12.: Buffer lehnt neue automatische YouTube-Posts im Free-Tarif ab ("not available on the Free plan right now"); Dunkelmodus YT 29.12. fehlgeschlagen (Tageslimit). Schon geplante YT-Posts pruefen, ob sie rausgehen. Nichts kaufen; Dominic laedt YT von Hand hoch oder Erinnerung (notification), wenn er zustimmt.
 ZAHLEN 29.12.: Stopp-Challenges IG 1456/1653, TT 840/527, YT 1213/1092 Aufrufe; Erklaervideos IG 149/204, TT 262/333, YT 43/398. Challenges klar bevorzugen.
 
