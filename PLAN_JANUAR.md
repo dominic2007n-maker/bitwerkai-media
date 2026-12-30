@@ -44,11 +44,17 @@ Cover ms | TT-Titel | Text | Hashtags. "PERFEKT-Zeile" = "Nur bei PERFEKT siehst
 
 ## GUELTIGE NACHMITTAGE ab 04.01. (IG + TT, 18:00) - ersetzt alle Nachmittags-Tabellen darunter; Texte fuer Spiele/Schnitt stehen dort
 Wunsch Dominic 29.12.: KEINE Erklaervideos mehr, nur Challenges, Schnitt-Raetsel, Satisfying. Bis 03.01. ist in Buffer alles getauscht (schnitt_01 lief 31.12., satisfying_ringe 30.12., satisfying_wachs 02.01.).
-04.01. schnitt_02 | 05.01. satisfying_krieg | 06.01. abendessen | 07.01. dein_auge_luegt | 08.01. satisfying_klang | 09.01. schnitt_03 | 10.01. endlos_zoom | 11.01. satisfying_regen | 12.01. finde_fehler_2 | 13.01. schnitt_05 | 14.01. satisfying_pilinie | 15.01. schnitt_06 | 16.01. was_fehlt | 17.01. schnitt_04 | 18.01. farbe_statt_wort | 19.01. schnitt_08 | 20.01. ausrede_v2 | 21.01. schnitt_09 | 22.01. schnitt_07 | 23.01. schnitt_10
-Satisfying (de/satisfying_X, en/satisfying_rings|grow|colors|sync|jars|pi; Quellcode quellcode/satis):
+04.01. schnitt_02 | 05.01. satisfying_sand | 06.01. abendessen | 07.01. dein_auge_luegt | 08.01. satisfying_klang | 09.01. schnitt_03 | 10.01. satisfying_steine | 11.01. satisfying_regen | 12.01. finde_fehler_2 | 13.01. schnitt_05 | 14.01. satisfying_pilinie | 15.01. schnitt_06 | 16.01. satisfying_sortieren | 17.01. schnitt_04 | 18.01. farbe_statt_wort | 19.01. schnitt_08 | 20.01. satisfying_labyrinth | 21.01. schnitt_09 | 22.01. schnitt_07 | 23.01. schnitt_10 | 24.01. satisfying_doppel | 25.01. endlos_zoom | 26.01. was_fehlt | 27.01. ausrede_v2
+(satisfying_krieg lief schon 30.12. 20:30)
+Satisfying (de/satisfying_X, en/satisfying_rings|grow|colors|sync|jars|pi|sand|bricks|sorting|maze|doubling; Quellcode quellcode/satis):
 | Datei | Cover ms | TT-Titel | Text |
 |---|---|---|---|
 | satisfying_krieg | 12000 | Welche Farbe gewinnt? | Pink, Blau, Gelb oder Grün? 🎨 Such dir JETZT eine Farbe aus, die Führung wechselt bis zum Schluss. Schreib sie 👇 |
+| satisfying_sand | 9000 | Was malt der Sand? | 10.000 Sandkörner malen ein Bild. ⏳ Bei wie viel Prozent hast du es erkannt? 👇 |
+| satisfying_steine | 6000 | Trifft er den letzten Stein? | 110 Steine, 1 Ball. 🧱 Trifft er auch den allerletzten? Schreib deinen Tipp 👇 |
+| satisfying_sortieren | 9000 | Wann ist der Regenbogen fertig? | Vom Chaos zum perfekten Regenbogen. 🌈 Wie befriedigend, von 1 bis 10? 👇 |
+| satisfying_labyrinth | 10000 | Findet das Licht den Ausgang? | Hättest du den Weg gefunden? 🌟 Such mit, bevor das Licht da ist! 👇 |
+| satisfying_doppel | 14000 | 1 raus = 2 neue! | Für jeden Ball, der rausfliegt, kommen zwei neue. 😳 Wie viele sind es am Ende? Tipp jetzt 👇 |
 | satisfying_klang | 5000 | Wann sind alle wieder gleich? | Mach den Ton an! 🎵 Hörst du, wann alle Punkte wieder zusammenkommen? 👇 |
 | satisfying_regen | 15000 | Welches Glas ist zuerst voll? | Setz auf ein Glas, bevor es losgeht! 🫙 Welche Farbe ist zuerst voll? 👇 |
 | satisfying_pilinie | 12000 | Trifft die Linie ihren Start? | Findet diese Linie jemals zurück zum Anfang? 🌀 Ja oder nein? 👇 |
