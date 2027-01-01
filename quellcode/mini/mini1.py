@@ -108,4 +108,4 @@ def ton(S):
     put("f",whoosh(.9),TS+.15,.4); put("f",rise(1.),TP-1.,.15); put("f",flt(ns(.05),800,6000)*np.exp(-tm(.05)*70),TP,.9); put("f",boom(.6),TP,.5); [put("f",ding(q,1.3,3.4),TP+.06+i*.08,.28) for i,q in enumerate((659,784,1047,1319))]
     for i in range(14): x=tm(.22); r=random.Random(i); f=r.uniform(420,820); put("f",np.sin(2*np.pi*(f*x+f*.35*np.sin(np.pi*x/.22)*.05))*np.sin(np.pi*x/.22),TP+.25+r.uniform(0,1.5),.07)
 frame,_s,N=bau(TEND,z,(T2("MINI-WERKSTATT","MINI WORKSHOP"),T2("WAS ALS NÄCHSTES?","WHAT'S NEXT?"),(("A",T2("Kopfhörer putzen","Clean the earbuds")),("B",T2("Staubiger Laptop","Dusty laptop")),("C",T2("Verkalkter Wasserkocher","Limescale kettle")),("D",T2("Deine Idee!","Your idea!"))),T2("Schreib's + folge für Teil 2!","Comment + follow for part 2!")),ton,[TP])
-def sound(): _s('s_mini1')
+def sound(): _s('mini1')
