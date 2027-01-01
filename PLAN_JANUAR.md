@@ -1,5 +1,7 @@
 # Einplan-Tabelle (Stand 27.12.2026)
 GUTHABEN-REGEL (Dominic, 28.12.): hoechstens 80 % des Wochenguthabens verbrauchen. Stand ist fuer Claude nicht sichtbar: sparsam arbeiten, bei Erinnerungen nur posten, keine neuen Videos ohne Auftrag.
+FREIE HAND bis 15.01. (Dominic 01.01. 18:51): Insta-Account (bitwerk.ai) selbststaendig mit eigenem Content bespielen, was ich fuer gut halte; Ziel laut ihm 10.000 Follower (ihm gesagt: nicht garantierbar). ABER Guthaben schonen: fertige Videos zuerst, neue nur sparsam. Problem: viele Aufrufe (17.092 in 13 Posts), laut Buffer 0 Follows. Deshalb in jeden neuen Text "Folge @bitwerk.ai fuer die naechste Runde" und Serien bilden. songquiz_1 laeuft 01.01. 21:30 IG+TT. Inspo von ihm: Miniatur-Bauarbeiter reparieren Ladebuchse (miniature_world.02) - eigene Umsetzung in Blender moeglich, nur auf sein Okay. Auswertung 03.01. und 08.01.: Follows pro Post ansehen.
+
 FUSS-SPIEL (Wunsch Dominic 01.01.; de/fuss_1..3, en/feet_1..3; 1 Bergkoenig, 2 Can-Can, 3 Tuerkischer Marsch; gemeinfreie Stuecke, selbst vertont; Cover 3600 ms, TT-Titel "Spiel mit deinen Fuessen!" mit ü/ß, Text: "Spiel das mit deinen FÜSSEN! 🦶🎵 Links, rechts, klatschen und es wird immer schneller. Wie weit kommst du? Schreib dein Level 👇" + 3D-Zeile + #challenge #rhythmus #musik #tanzen #reaktionstest):
 - fuss_1: IG+TT am 01.01. 20:00, beim 17-Uhr-Termin eintragen (dann ist ein Buffer-Platz frei); YouTube 02.01.
 - fuss_2: IG+TT 06.01. 18:00; YouTube 05.01. | fuss_3: IG+TT 12.01. 18:00; YouTube 09.01. (statt der bisherigen Eintraege, die ans Ende rutschen)
