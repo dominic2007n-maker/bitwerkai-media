@@ -1,6 +1,5 @@
 # Einplan-Tabelle (Stand 27.12.2026)
 GUTHABEN-REGEL (Dominic, 28.12.): hoechstens 80 % des Wochenguthabens verbrauchen. Stand ist fuer Claude nicht sichtbar: sparsam arbeiten, bei Erinnerungen nur posten, keine neuen Videos ohne Auftrag.
-STELLWERK (01.01. 23:56): Dominic plant YouTube selbst per Stellwerk-Ablauf mit youtube_plan.xlsx (20 Videos, 03.01.-12.01., je 10:00 und 18:00). Mein Windsor-Upload am 02.01. 18:00 (fuss_1) bleibt. Ab 03.01. VOR jedem eigenen YT-Upload per get_data pruefen, ob die Videos schon geplant auf dem Kanal liegen (Status private); wenn ja, keine eigenen YT-Uploads mehr.
 
 SERIE MINI-WERKSTATT (01.01., Dominic: "mach das!"): Folge 1 de/miniwerkstatt_1 (en/miniworkshop_1) IG+TT 02.01. 20:00; YouTube 03.01. 18:00 (Titel "Handy laedt nicht? Ruf die Mini-Crew! 👷"). Folge 2 nach Kommentaren (A Kopfhoerer, B Laptop, C Wasserkocher, D Idee) bauen, sobald Folge 1 ein paar Tage gelaufen ist (Entscheidung 05./06.01.). Figuren, Kran, Animation: quellcode/mini (szene.py, mini1.py) wiederverwenden, spart Guthaben.
 
