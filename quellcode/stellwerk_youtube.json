@@ -1,0 +1,203 @@
+{
+ "name": "BitWerkAI YouTube-Videos planen",
+ "steps": [
+  {
+   "type": "ask",
+   "question": "In welchem Ordner sollen die Videos gespeichert werden? Bitte den ganzen Pfad eingeben, ohne \\ am Ende.",
+   "var": "ordner"
+  },
+  {
+   "type": "command",
+   "label": "Terminliste laden",
+   "program": "curl.exe",
+   "args": "-f -L --create-dirs -o \"{{ordner}}\\youtube_plan.xlsx\" https://raw.githubusercontent.com/dominic2007n-maker/bitwerkai-media/main/youtube_plan.xlsx",
+   "limit": 120,
+   "var": "ausgabe",
+   "on_error": "stop"
+  },
+  {
+   "type": "open_url",
+   "url": "https://studio.youtube.com"
+  },
+  {
+   "type": "confirm",
+   "question": "Bist du bei YouTube angemeldet und ist oben rechts der Kanal BitWerkAI ausgewählt? Prüf auch kurz die Termine in youtube_plan.xlsx. Nach OK werden alle Videos geplant."
+  },
+  {
+   "type": "loop",
+   "mode": "until",
+   "times": 50,
+   "pause": 10,
+   "on_fail": "stop",
+   "steps": [
+    {
+     "type": "next_row",
+     "path": "{{ordner}}\\youtube_plan.xlsx",
+     "var": "zeile",
+     "empty": "end"
+    },
+    {
+     "type": "command",
+     "label": "Video laden",
+     "program": "curl.exe",
+     "args": "-f -L -o \"{{ordner}}\\{{zeile.Datei}}\" https://raw.githubusercontent.com/dominic2007n-maker/bitwerkai-media/main/de/{{zeile.Datei}}",
+     "limit": 300,
+     "var": "ausgabe",
+     "on_error": "stop"
+    },
+    {
+     "type": "open_url",
+     "label": "Upload-Fenster öffnen",
+     "url": "https://www.youtube.com/upload"
+    },
+    {
+     "type": "upload",
+     "where": "web",
+     "target": "Dateien auswählen",
+     "files": "{{ordner}}\\{{zeile.Datei}}",
+     "timeout": 60
+    },
+    {
+     "type": "wait_for",
+     "where": "web",
+     "target": {
+      "ai": "das Eingabefeld für den Titel des Videos im Upload-Fenster"
+     },
+     "state": "visible",
+     "timeout": 180
+    },
+    {
+     "type": "fill",
+     "where": "web",
+     "target": {
+      "ai": "das Eingabefeld für den Titel des Videos, vorhandenen Text ersetzen"
+     },
+     "text": "{{zeile.Titel}}",
+     "append": false
+    },
+    {
+     "type": "fill",
+     "where": "web",
+     "target": {
+      "ai": "das Eingabefeld für die Beschreibung des Videos"
+     },
+     "text": "{{zeile.Beschreibung}}",
+     "append": false
+    },
+    {
+     "type": "click",
+     "where": "web",
+     "label": "Nicht für Kinder",
+     "target": {
+      "ai": "die Auswahl, dass das Video nicht speziell für Kinder ist"
+     }
+    },
+    {
+     "type": "click",
+     "where": "web",
+     "target": "Weiter",
+     "label": "Weiter zu Videoelemente",
+     "retries": 2,
+     "timeout": 60
+    },
+    {
+     "type": "wait",
+     "seconds": 2
+    },
+    {
+     "type": "click",
+     "where": "web",
+     "target": "Weiter",
+     "label": "Weiter zu Überprüfungen",
+     "retries": 2,
+     "timeout": 60
+    },
+    {
+     "type": "wait",
+     "seconds": 2
+    },
+    {
+     "type": "click",
+     "where": "web",
+     "target": "Weiter",
+     "label": "Weiter zu Sichtbarkeit",
+     "retries": 2,
+     "timeout": 60
+    },
+    {
+     "type": "wait_for",
+     "where": "web",
+     "label": "Upload abwarten",
+     "target": {
+      "ai": "der Hinweis unten im Upload-Fenster, dass der Upload abgeschlossen ist oder die Verarbeitung oder Prüfung läuft"
+     },
+     "state": "visible",
+     "timeout": 900
+    },
+    {
+     "type": "click",
+     "where": "web",
+     "label": "Bereich Planen aufklappen",
+     "target": {
+      "ai": "der Bereich „Planen“ bei der Sichtbarkeit zum Aufklappen, nicht der Button unten rechts"
+     }
+    },
+    {
+     "type": "click",
+     "where": "web",
+     "label": "Datum öffnen",
+     "target": {
+      "ai": "das Auswahlfeld mit dem Veröffentlichungsdatum im Bereich Planen"
+     }
+    },
+    {
+     "type": "fill",
+     "where": "web",
+     "target": {
+      "ai": "das Textfeld für das Datum in der geöffneten Datumsauswahl"
+     },
+     "text": "{{zeile.Datum}}",
+     "append": false
+    },
+    {
+     "type": "keys",
+     "where": "web",
+     "keys": "Enter"
+    },
+    {
+     "type": "fill",
+     "where": "web",
+     "target": {
+      "ai": "das Feld mit der Uhrzeit im Bereich Planen"
+     },
+     "text": "{{zeile.Uhrzeit}}",
+     "append": false
+    },
+    {
+     "type": "keys",
+     "where": "web",
+     "keys": "Enter"
+    },
+    {
+     "type": "click",
+     "where": "web",
+     "label": "Video planen",
+     "target": {
+      "ai": "der Button „Planen“ unten rechts im Upload-Fenster"
+     },
+     "critical": true,
+     "expect": "Video geplant",
+     "timeout": 120
+    },
+    {
+     "type": "mark_done",
+     "status": "fertig"
+    }
+   ]
+  },
+  {
+   "type": "notify",
+   "text": "Alle anstehenden YouTube-Videos sind geplant."
+  }
+ ]
+}
