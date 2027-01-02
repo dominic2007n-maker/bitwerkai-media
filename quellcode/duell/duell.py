@@ -5,7 +5,7 @@ _F=ImageFont.truetype('/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf',109); 
 def emo(c,ch,x,y,s):
     if ch not in _C:
         im=Image.new('RGBA',(136,128),(0,0,0,0)); ImageDraw.Draw(im).text((0,0),ch,font=_F,embedded_color=True); im=im.resize((408,384),Image.LANCZOS); a=np.array(im).astype(np.float32); al=a[...,3:]/255; a[...,:3]=np.clip(a[...,:3],0,255)*al; b=np.ascontiguousarray(a[...,[2,1,0,3]].astype(np.uint8)); _C[ch]=(b,C.ImageSurface(C.FORMAT_ARGB32,408,384,data=b,stride=408*4))
-    c.save(); c.translate(x,y); c.scale(s/408,s/408); c.set_source_surface(_C[ch][1],-204,-192); c.paint(); c.restore()
+    c.save(); c.translate(x,y); s=max(s,2); c.scale(s/408,s/408); c.set_source_surface(_C[ch][1],-204,-192); c.paint(); c.restore()
 RO=(240,52,60); GR=(30,196,92); BU=(40,120,250); GB=(255,206,30); ORA=(255,128,20); LI=(165,80,245); DK=(22,18,44); YM=930; HK=2.3; IN=1.55; HO=1.15; RV=.85
 # Karten: ('f',Farbe) ('t',Text) ('w',Wort,Farbe) ('e',Emoji) ('p',E1,E2) ('a',Wort,Winkel)
 def karte(c,k,q,ok):
