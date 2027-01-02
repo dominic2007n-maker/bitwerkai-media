@@ -1,4 +1,11 @@
 # Einplan-Tabelle (Stand 27.12.2026)
+
+TEILEN-FORMATE (02.01., Dominic: doppelte Nutzung darf genutzt werden). Befund aus 20 IG-Reels: im Schnitt ca. 1.400 Aufrufe, aber nur 0-2 mal geteilt; laengste Verweildauer: Fuss-Spiel (13 s). Deshalb Spiele fuer 2+ Personen: de/duell_1..3 (en/duel_1..3), de/zeig_1..2 (en/point_1..2), Code quellcode/duell, Cover 1200 ms.
+GILT VOR DEN TABELLEN UNTEN (IG+TT nachmittags 18:00):
+02.01. 17:00 duell_1 (statt satisfying_wachs) GEPLANT | 03.01. 18:00 zeig_2 Familie (statt akku_rennen) GEPLANT | 06.01. fuss_2 | 07.01. satisfying_wachs | 08.01. (Fr) duell_2 | 09.01. (Sa) zeig_1 Freunde | 10.01. akku_rennen | 11.01. schnitt_03 | 12.01. fuss_3 | 13.01. satisfying_steine | 15.01. (Fr) duell_3; danach die liegen gebliebenen der alten Liste. Laufen Duell/Zeig deutlich besser (v.a. geteilt, Follows), frueher bringen und neue Folgen bauen; sonst nicht weiterbauen.
+Text Duell: "1 Handy, 2 Spieler: Wer haut zuerst auf den Tisch? 👊 4 Runden, und das Finale zaehlt (ä) doppelt. Schick das der Person, gegen die du gewinnst 😏 Wie ging's aus? 👇" + "Folge @bitwerk.ai für das nächste Duell 🔥" (TikTok: "Folge mir ...") #duell #challenge #reaktionstest #freunde #spieleabend; TT-Titel "1 Handy, 2 Spieler: DUELL!"
+Text zeig_1: "Spiel das mit deinen Freunden! 🫵 Bei 0 zeigen ALLE gleichzeitig. Auf wen wurde bei euch am meisten gezeigt? Schick's in eure Gruppe 😂👇" #freunde #spiel #challenge #lustig #spieleabend; TT-Titel "Zeig auf die Person, die …"
+YOUTUBE dazu: 04.01. duell_1 "1 Handy, 2 Spieler: DUELL! 👊", 06.01. zeig_2 "Zeig auf die Person, die … 🫵", 08.01. duell_2; Rest rutscht.
 GUTHABEN-REGEL (Dominic, 28.12.): hoechstens 80 % des Wochenguthabens verbrauchen. Stand ist fuer Claude nicht sichtbar: sparsam arbeiten, bei Erinnerungen nur posten, keine neuen Videos ohne Auftrag.
 
 SERIE MINI-WERKSTATT (01.01., Dominic: "mach das!"): Folge 1 de/miniwerkstatt_1 (en/miniworkshop_1) IG+TT 02.01. 20:00; YouTube 03.01. 18:00 (Titel "Handy laedt nicht? Ruf die Mini-Crew! 👷"). Folge 2 nach Kommentaren (A Kopfhoerer, B Laptop, C Wasserkocher, D Idee) bauen, sobald Folge 1 ein paar Tage gelaufen ist (Entscheidung 05./06.01.). Figuren, Kran, Animation: quellcode/mini (szene.py, mini1.py) wiederverwenden, spart Guthaben.
